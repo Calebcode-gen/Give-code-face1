@@ -14,9 +14,5 @@ Student Information:
  The program displays the grade for each subject, the average mark and the overall verdict.
 
  Here is My Live App link is:
- 
-
-
-Testing:
-Test             Input                        Python Output                            App Output
+ https://three-course-grade-compass.lovable.app
  
