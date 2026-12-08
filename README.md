@@ -17,10 +17,12 @@ Student Information:
  https://three-course-grade-compass.lovable.app
 
 Testing:
-Test          Input                  Python Output                             App Output
-1            80,75,90                A,B,A, Average= 81.67,Pass             
-2            85,82,80                A,A,A, Average= 82.33,Pass    
-3            60,55,65                C,D,C, Average= 60.0, Pass
-4            55,45,40                D,E,E, Average= 46.67, Fail
-
+Test          Input                  Python Output                                 App Output
+1            80,75,90                A,B,A, Average= 81.67,Pass                A,B,A, Average= 81.67,Pass
+2            85,82,80                A,A,A, Average= 82.33,Pass                A,A,A, Average= 82.33,Pass
+3            60,55,65                C,D,C, Average= 60.0, Pass                C,D,C, Average= 60.0,Pass
+4            55,45,40                D,E,E, Average= 46.67, Fail               D,E,E, Average= 46.67,Fail
+5           -80,-60,-85            Invalid Input. Marks must be between       Invalid Input
+                                     0 and 100.
+                                 
  
